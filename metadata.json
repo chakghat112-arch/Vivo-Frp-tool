@@ -1,0 +1,6 @@
+{
+  "name": "Vivo USB Mode Monitor",
+  "description": "Real-time WebUSB status indicator detecting Vivo devices connected in Fastboot or Qualcomm EDL 9008 mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
